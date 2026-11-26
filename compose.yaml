@@ -1,4 +1,11 @@
 services:
+  c01:
+    build:
+      context: ./benchmarks/C01-safe
+      dockerfile: Dockerfile
+    ports:
+      - "127.0.0.1:3001:3000"
+
   c02:
     build:
       context: ./benchmarks/C02-present-unused

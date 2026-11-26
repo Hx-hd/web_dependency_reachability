@@ -1,0 +1,17 @@
+{
+    "caseId": "C01",
+    "classification": "SAFE",
+    "dependency": "lodash",
+    "version": "4.18.1",
+    "advisories": [
+        "CVE-2021-23337",
+        "CVE-2026-4800"
+    ],
+    "dependencyInstalled": true,
+    "dependencyUsed": true,
+    "dependencyWebReachable": true,
+    "affectedBySelectedVulnerabilities": false,
+    "endpoint": "/api/demo",
+    "function": "lodash.escape",
+    "reason": "The application uses a patched version of lodash that is not affected by the selected vulnerabilities."
+}

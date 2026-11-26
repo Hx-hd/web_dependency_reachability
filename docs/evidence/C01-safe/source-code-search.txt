@@ -1,0 +1,14 @@
+﻿
+caseInfo.js:5:    packageName: "lodash",
+caseInfo.js:9:    routeEnd: "patched lodash function"
+controllers\demoController.js:3:const { runDemo } = require('../services/demoService');
+controllers\demoController.js:7:    res.json(runDemo(name));
+routes\demoRoutes.js:9:router.get('/', home);
+routes\demoRoutes.js:10:router.get('/api/demo', demo);
+services\demoService.js:3:const lodash = require('lodash');
+services\demoService.js:5:function runDemo(name) {
+services\demoService.js:6:    const safeName = lodash.escape(name);
+services\demoService.js:11:        sink: 'patched lodash function'
+services\demoService.js:15:module.exports = { runDemo };
+
+

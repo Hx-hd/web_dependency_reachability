@@ -1,0 +1,1 @@
+{"message":"Hello, Hanyi!","selectedDependencyCalled":true,"sink":"patched lodash function"}

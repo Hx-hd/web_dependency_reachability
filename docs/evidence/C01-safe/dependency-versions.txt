@@ -1,0 +1,4 @@
+﻿c01-safe@1.0.0 C:\Users\hanyi\Downloads\web_dependency_reachability\benchmarks\C01-safe
+Γö£ΓöÇΓöÇ express@5.3.0
+ΓööΓöÇΓöÇ lodash@4.18.1
+
