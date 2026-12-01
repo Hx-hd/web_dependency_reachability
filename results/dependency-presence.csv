@@ -1,0 +1,5 @@
+﻿Case,Package,Version,Installed,Dependency Type
+C01,lodash,4.18.1,Yes,DIRECT_DEPENDENCY
+C02,lodash,4.17.20,Yes,DIRECT_DEPENDENCY
+C03,minimist,1.2.5,Yes,DIRECT_DEPENDENCY
+C04,lodash,4.17.20,Yes,DIRECT_DEPENDENCY

@@ -1,0 +1,12 @@
+Command: sudo docker compose exec c03 npm run offline
+
+Output:
+> dependency-lab-c03@1.0.0 offline
+> node scripts/offline-report.js
+
+[INTERNAL EVIDENCE] minimist@1.2.5 was invoked by scripts/offline-report.js
+{
+  "_": [],
+  "format": "json",
+  "limit": 3
+}

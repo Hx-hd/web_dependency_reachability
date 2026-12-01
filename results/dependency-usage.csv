@@ -1,0 +1,5 @@
+case_id,package,imported,function_called,call_location,usage_context
+C01,lodash,YES,YES,services/demoService.js,WEB_SERVICE
+C02,lodash,NO,NO,N/A,UNUSED
+C03,minimist,YES,YES,scripts/offline-report.js,INTERNAL_SCRIPT
+C04,lodash,YES,YES,services/demoService.js,WEB_SERVICE

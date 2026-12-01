@@ -1,0 +1,5 @@
+Command: curl "http://localhost:3001/api/demo?name=Student"
+
+Output:
+
+{"caseId":"C01","expectedClassification":"SAFE","output":"Hello, Student!","selectedDependencyCalled":true,"routeTrace":"GET /api/demo -> routes/demoRoutes.js -> controllers/demoController.js -> services/demoService.js -> lodash.template()","explanation":"This is benign reachability evidence, not proof that a vulnerability can be exploited."}

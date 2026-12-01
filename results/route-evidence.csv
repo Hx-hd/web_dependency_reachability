@@ -1,0 +1,5 @@
+case_id,package,http_endpoint,dependency_function,http_reachable,evidence
+C01,lodash,GET /api/demo,template,YES,HTTP route calls patched lodash template; C01-http-response.txt and services/demoService.js
+C02,lodash,GET /api/demo,N/A,NO,No lodash import or call; C02-http-response.txt and services/demoService.js
+C03,minimist,GET /api/demo,minimist,NO,Only scripts/offline-report.js invokes minimist; C03-internal-execution.txt and C03-http-response.txt
+C04,lodash,GET /api/demo,template,YES,HTTP route and C04-container-logs.txt confirm lodash template invocation

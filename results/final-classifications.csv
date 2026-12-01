@@ -1,0 +1,10 @@
+case_id,package,installed_version,cve_id,ghsa_id,npm_detected,osv_detected,dependency_present,dependency_used,relevant_function,http_reachable,classification,evidence
+C02,lodash,4.17.20,CVE-2020-28500,GHSA-29mw-wpgm-hmr9,YES,YES,YES,NO,toNumber / trim / trimEnd,NO,PRESENT_UNUSED,dependency-usage.csv; source-code-search.txt
+C02,lodash,4.17.20,CVE-2021-23337,GHSA-35jh-r3h4-6jhm,YES,YES,YES,NO,template,NO,PRESENT_UNUSED,dependency-usage.csv; source-code-search.txt
+C02,lodash,4.17.20,CVE-2026-4800,GHSA-r5fr-rjxr-66jc,YES,YES,YES,NO,template,NO,PRESENT_UNUSED,dependency-usage.csv; source-code-search.txt
+C02,lodash,4.17.20,CVE-2025-13465,GHSA-xxjr-mmjv-4gpg,YES,YES,YES,NO,unset / omit / pullAt,NO,PRESENT_UNUSED,dependency-usage.csv; source-code-search.txt
+C03,minimist,1.2.5,CVE-2021-44906,GHSA-xvch-5gv4-984h,YES,YES,YES,YES,minimist,NO,USED_NOT_WEB_REACHABLE,route-evidence.csv; C03-internal-execution.txt; source-code-mapping.md
+C04,lodash,4.17.20,CVE-2020-28500,GHSA-29mw-wpgm-hmr9,YES,YES,YES,YES,toNumber / trim / trimEnd,UNKNOWN,UNKNOWN,HTTP evidence confirms template only; relevant function call path not established
+C04,lodash,4.17.20,CVE-2021-23337,GHSA-35jh-r3h4-6jhm,YES,YES,YES,YES,template,YES,WEB_REACHABLE,route-evidence.csv; C04-container-logs.txt; source-code-mapping.md
+C04,lodash,4.17.20,CVE-2026-4800,GHSA-r5fr-rjxr-66jc,YES,YES,YES,YES,template,YES,WEB_REACHABLE,route-evidence.csv; C04-container-logs.txt; source-code-mapping.md
+C04,lodash,4.17.20,CVE-2025-13465,GHSA-xxjr-mmjv-4gpg,YES,YES,YES,YES,unset / omit / pullAt,UNKNOWN,UNKNOWN,HTTP evidence confirms template only; relevant function call path not established

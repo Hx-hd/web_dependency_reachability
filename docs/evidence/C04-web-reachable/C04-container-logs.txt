@@ -1,0 +1,6 @@
+Command: sudo docker compose logs --tail=30 c04 (After running the curl test)
+
+Output:
+c04-1  | [LAB] C04 listening on port 3000
+c04-1  | [REACHABILITY] C04 GET /api/demo -> lodash.template()
+c04-1  | [REACHABILITY] C04 GET /api/demo -> lodash.template()
