@@ -1,0 +1,31 @@
+{
+  "package": "minimist",
+  "locked_versions": [
+    "1.2.5"
+  ],
+  "installed_version": null,
+  "dependency_present": true,
+  "direct_dependency": true,
+  "import_path": "scripts/offline-report.js",
+  "function_calls": {
+    "minimist": [
+      "scripts/offline-report.js"
+    ]
+  },
+  "http_paths": {},
+  "supported_route_trace_complete": true,
+  "npm_findings": [
+    "GHSA-xvch-5gv4-984h"
+  ],
+  "osv_findings": [
+    "GHSA-xvch-5gv4-984h"
+  ],
+  "classifications": [
+    {
+      "advisory": "GHSA-xvch-5gv4-984h",
+      "cve": "CVE-2021-44906",
+      "classification": "USED_NOT_WEB_REACHABLE",
+      "evidence": "scripts/offline-report.js"
+    }
+  ]
+}
