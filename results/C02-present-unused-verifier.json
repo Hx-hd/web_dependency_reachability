@@ -1,0 +1,51 @@
+{
+  "package": "lodash",
+  "locked_versions": [
+    "4.17.20"
+  ],
+  "installed_version": null,
+  "dependency_present": true,
+  "direct_dependency": true,
+  "import_path": null,
+  "function_calls": {},
+  "http_paths": {},
+  "supported_route_trace_complete": true,
+  "npm_findings": [
+    "GHSA-29mw-wpgm-hmr9",
+    "GHSA-35jh-r3h4-6jhm",
+    "GHSA-r5fr-rjxr-66jc",
+    "GHSA-xxjr-mmjv-4gpg"
+  ],
+  "osv_findings": [
+    "GHSA-29mw-wpgm-hmr9",
+    "GHSA-35jh-r3h4-6jhm",
+    "GHSA-r5fr-rjxr-66jc",
+    "GHSA-xxjr-mmjv-4gpg"
+  ],
+  "classifications": [
+    {
+      "advisory": "GHSA-29mw-wpgm-hmr9",
+      "cve": "CVE-2020-28500",
+      "classification": "PRESENT_UNUSED",
+      "evidence": "No static import found; confirm no dynamic loading."
+    },
+    {
+      "advisory": "GHSA-35jh-r3h4-6jhm",
+      "cve": "CVE-2021-23337",
+      "classification": "PRESENT_UNUSED",
+      "evidence": "No static import found; confirm no dynamic loading."
+    },
+    {
+      "advisory": "GHSA-r5fr-rjxr-66jc",
+      "cve": "CVE-2026-4800",
+      "classification": "PRESENT_UNUSED",
+      "evidence": "No static import found; confirm no dynamic loading."
+    },
+    {
+      "advisory": "GHSA-xxjr-mmjv-4gpg",
+      "cve": "CVE-2025-13465",
+      "classification": "PRESENT_UNUSED",
+      "evidence": "No static import found; confirm no dynamic loading."
+    }
+  ]
+}

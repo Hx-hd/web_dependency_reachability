@@ -1,0 +1,30 @@
+{
+  "package": "lodash",
+  "locked_versions": [
+    "4.18.1"
+  ],
+  "installed_version": "4.18.1",
+  "dependency_present": true,
+  "direct_dependency": true,
+  "import_path": "services/demoService.js",
+  "function_calls": {
+    "template": [
+      "services/demoService.js"
+    ]
+  },
+  "http_paths": {
+    "template": [
+      "GET /api/demo -> routes/demoRoutes.js -> controllers/demoController.js:run -> services/demoService.js:runDemo -> lodash.template"
+    ]
+  },
+  "supported_route_trace_complete": true,
+  "npm_findings": [],
+  "osv_findings": [],
+  "classifications": [
+    {
+      "advisory": "None reported",
+      "classification": "SAFE",
+      "evidence": "No matching findings in supplied scans."
+    }
+  ]
+}

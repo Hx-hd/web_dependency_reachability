@@ -1,0 +1,59 @@
+{
+  "package": "lodash",
+  "locked_versions": [
+    "4.17.20"
+  ],
+  "installed_version": null,
+  "dependency_present": true,
+  "direct_dependency": true,
+  "import_path": "services/demoService.js",
+  "function_calls": {
+    "template": [
+      "services/demoService.js"
+    ]
+  },
+  "http_paths": {
+    "template": [
+      "GET /api/demo -> routes/demoRoutes.js -> controllers/demoController.js:run -> services/demoService.js:runDemo -> lodash.template"
+    ]
+  },
+  "supported_route_trace_complete": true,
+  "npm_findings": [
+    "GHSA-29mw-wpgm-hmr9",
+    "GHSA-35jh-r3h4-6jhm",
+    "GHSA-r5fr-rjxr-66jc",
+    "GHSA-xxjr-mmjv-4gpg"
+  ],
+  "osv_findings": [
+    "GHSA-29mw-wpgm-hmr9",
+    "GHSA-35jh-r3h4-6jhm",
+    "GHSA-r5fr-rjxr-66jc",
+    "GHSA-xxjr-mmjv-4gpg"
+  ],
+  "classifications": [
+    {
+      "advisory": "GHSA-29mw-wpgm-hmr9",
+      "cve": "CVE-2020-28500",
+      "classification": "UNKNOWN",
+      "evidence": "Relevant function path not established; manual review needed."
+    },
+    {
+      "advisory": "GHSA-35jh-r3h4-6jhm",
+      "cve": "CVE-2021-23337",
+      "classification": "WEB_REACHABLE",
+      "evidence": "GET /api/demo -> routes/demoRoutes.js -> controllers/demoController.js:run -> services/demoService.js:runDemo -> lodash.template"
+    },
+    {
+      "advisory": "GHSA-r5fr-rjxr-66jc",
+      "cve": "CVE-2026-4800",
+      "classification": "WEB_REACHABLE",
+      "evidence": "GET /api/demo -> routes/demoRoutes.js -> controllers/demoController.js:run -> services/demoService.js:runDemo -> lodash.template"
+    },
+    {
+      "advisory": "GHSA-xxjr-mmjv-4gpg",
+      "cve": "CVE-2025-13465",
+      "classification": "UNKNOWN",
+      "evidence": "Relevant function path not established; manual review needed."
+    }
+  ]
+}
